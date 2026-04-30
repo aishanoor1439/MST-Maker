@@ -1,3 +1,9 @@
+It looks like the issues you're seeing are likely due to **hidden non-breaking space characters** (often introduced when copying from certain editors or PDFs) and some **spacing inconsistencies** in the Markdown syntax. These can prevent GitHub or other viewers from rendering lists, tables, and code blocks correctly.
+
+I have cleaned up the formatting, fixed the spacing for the badges/lists, and ensured the tables are structured properly.
+
+### Fixed README.md
+
 ```markdown
 # 🗺️ MST Algorithms Visualizer - Pakistan Cities
 
@@ -13,11 +19,11 @@
 
 ## ✨ Key Highlights
 
-✔ Interactive step-by-step algorithm execution  
-✔ Real geographic coordinates and distances  
-✔ Dual algorithm comparison (Kruskal vs Prim)  
-✔ Live visual feedback with color-coded elements  
-✔ Dynamic results table with running total  
+* ✔ Interactive step-by-step algorithm execution
+* ✔ Real geographic coordinates and distances
+* ✔ Dual algorithm comparison (Kruskal vs Prim)
+* ✔ Live visual feedback with color-coded elements
+* ✔ Dynamic results table with running total
 
 ---
 
@@ -25,10 +31,10 @@
 
 This project visualizes how **greedy algorithms** solve the **Minimum Spanning Tree (MST)** problem using real-world geographic data from **10 major Pakistani cities**. Users can click through each step to see:
 
-* How Kruskal's algorithm globally selects smallest edges without creating cycles
-* How Prim's algorithm grows a single tree by always adding the closest unvisited city
-* Real distance calculations between cities using the Haversine formula
-* Visual representation on an actual Pakistan administrative map
+* How Kruskal's algorithm globally selects smallest edges without creating cycles.
+* How Prim's algorithm grows a single tree by always adding the closest unvisited city.
+* Real distance calculations between cities using the Haversine formula.
+* Visual representation on an actual Pakistan administrative map.
 
 The application serves as an **interactive teaching tool** for graph algorithms, data structures (Union-Find, Priority Queue), and geographic information visualization.
 
@@ -36,20 +42,20 @@ The application serves as an **interactive teaching tool** for graph algorithms,
 
 ## 🎯 Objectives
 
-* Demonstrate Kruskal's and Prim's algorithms visually
-* Calculate and display real distances between Pakistani cities
-* Show cycle detection in Kruskal using Union-Find
-* Show frontier expansion in Prim using Min-Heap
-* Provide click-based step progression for classroom teaching
-* Generate MST edge tables with cumulative totals
-* Compare both algorithms producing the same optimal result
+* Demonstrate Kruskal's and Prim's algorithms visually.
+* Calculate and display real distances between Pakistani cities.
+* Show cycle detection in Kruskal using Union-Find.
+* Show frontier expansion in Prim using Min-Heap.
+* Provide click-based step progression for classroom teaching.
+* Generate MST edge tables with cumulative totals.
+* Compare both algorithms producing the same optimal result.
 
 ---
 
 ## 🗺️ Cities Included
 
 | City | Coordinates |
-|------|-------------|
+| :--- | :--- |
 | Karachi | 24.8607°N, 67.0011°E |
 | Lahore | 31.5204°N, 74.3587°E |
 | Islamabad | 33.6844°N, 73.0479°E |
@@ -77,23 +83,23 @@ The application serves as an **interactive teaching tool** for graph algorithms,
 ## 🧩 Algorithm Modules
 
 ### Kruskal's Algorithm
-* Edge-based global minimum selection
-* Union-Find data structure for cycle detection
-* Pre-sorted edge processing
-* Multiple tree merging strategy
+* Edge-based global minimum selection.
+* Union-Find data structure for cycle detection.
+* Pre-sorted edge processing.
+* Multiple tree merging strategy.
 
-### Prim's Algorithm  
-* Vertex-based local growth
-* Min-Heap priority queue implementation
-* Single tree expansion from starting city
-* Dynamic frontier edge updates
+### Prim's Algorithm
+* Vertex-based local growth.
+* Min-Heap priority queue implementation.
+* Single tree expansion from starting city.
+* Dynamic frontier edge updates.
 
 ---
 
 ## 🎨 Visual Elements
 
 | Color | Meaning |
-|-------|---------|
+| :--- | :--- |
 | 🟢 Green Edge | Accepted MST edge with weight |
 | 🔴 Red Dashed | Rejected edge (creates cycle) |
 | 🟡 Yellow Flash | Currently processing edge |
@@ -105,10 +111,10 @@ The application serves as an **interactive teaching tool** for graph algorithms,
 
 ## 📊 MST Results
 
-Both algorithms produce the same Minimum Spanning Tree with **total cost of 2599 km**:
+Both algorithms produce the same Minimum Spanning Tree with a **total cost of 2599 km**:
 
 | Step | Edge | Weight (km) |
-|------|------|-------------|
+| :--- | :--- | :--- |
 | 1 | {Lahore, Faisalabad} | 116 |
 | 2 | {Islamabad, Peshawar} | 145 |
 | 3 | {Karachi, Hyderabad} | 148 |
@@ -146,7 +152,7 @@ python prim_viz.py
 ## 🧪 Algorithm Comparison
 
 | Aspect | Kruskal | Prim |
-|--------|---------|------|
+| :--- | :--- | :--- |
 | **Approach** | Edge-based | Vertex-based |
 | **Starting Point** | None (global) | Requires starting city |
 | **Growth Pattern** | Multiple trees merging | Single tree expanding |
@@ -162,17 +168,16 @@ python prim_viz.py
 
 This visualizer is ideal for:
 
-* **Classroom Demonstrations** - Interactive step-by-step execution
-* **Algorithm Comparison** - Side-by-side understanding of greedy approaches
-* **Data Structure Visualization** - See Union-Find and Priority Queues in action
-* **Geographic Applications** - Real-world context for theoretical algorithms
-* **Graph Theory Education** - Visual explanation of MST properties
+* **Classroom Demonstrations** - Interactive step-by-step execution.
+* **Algorithm Comparison** - Side-by-side understanding of greedy approaches.
+* **Data Structure Visualization** - See Union-Find and Priority Queues in action.
+* **Geographic Applications** - Real-world context for theoretical algorithms.
+* **Graph Theory Education** - Visual explanation of MST properties.
 
 ---
 
 ## 📝 Console Output Example
-
-```
+```text
 ==================================================
 PRIM'S ALGORITHM - Starting from: Karachi
 ==================================================
@@ -233,7 +238,7 @@ dist, u, v = heapq.heappop(priority_queue)
 Bachelor in Software Engineering – Bahria University Karachi Campus  
 Diploma in Software Engineering – Aptech  
 
-🔗 LinkedIn: [https://www.linkedin.com/in/aisha-noor-3520062a6/]
+🔗 LinkedIn: [Aisha Noor](https://www.linkedin.com/in/aisha-noor-3520062a6/)
 
 ---
 
